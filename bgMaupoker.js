@@ -67,7 +67,7 @@ body::before {
 @media screen and (min-width: 769px) {
   body::before {
     background-image:
-      url("http://plcl.me/images/AgasR.jpg") !important;
+      url("http://plcl.me/images/iCDyV.jpg") !important;
 
     background-position: center top !important;
     background-size: cover !important;
@@ -80,7 +80,7 @@ body::before {
 @media screen and (max-width: 768px) {
   body::before {
     background-image:
-      url("http://plcl.me/images/vcyW3.jpg") !important;
+      url("http://plcl.me/images/rUJTn.jpg") !important;
 
     background-position: center center !important;
     background-size: cover !important;
